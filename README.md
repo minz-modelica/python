@@ -1,2 +1,1 @@
-# python
-examples
+Fouier epicycles animation with Python
